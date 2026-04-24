@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.productivity_tracker_for_entrepreneurs.controller.ProjectController"
+      spacing="10"
+      style="-fx-padding:20;">
+
+    <TextField fx:id="titreField" promptText="Titre"/>
+
+    <TextArea fx:id="descField" promptText="Description"/>
+
+    <Button text="Créer" onAction="#handleCreateProject"/>
+    <Button text="Supprimer" onAction="#handleDeleteProject"/>
+
+    <Label fx:id="statusLabel"/>
+
+    <TableView fx:id="projectTable">
+
+        <columns>
+            <TableColumn fx:id="colTitre" text="Titre"/>
+            <TableColumn fx:id="colStatut" text="Statut"/>
+        </columns>
+
+    </TableView>
+
+</VBox>
